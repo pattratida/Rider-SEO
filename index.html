@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>ไรเดอร์ SEO</title>
+<meta name="claude:search" content="เกม 3 มิติขับมอเตอร์ไซค์ส่งอาหารในเมืองย่านคลองสามวา สำหรับทบทวนบทเรียนการตลาดออนไลน์ นักเรียนแต่งตัวไรเดอร์ เลือกออเดอร์ที่เด้งขึ้น แล้วบังคับรถเองไปส่งตามสถานที่จริงรอบวิทยาลัย เก็บเหรียญ ตอบคำถาม SEO และบทที่ 1–3 ฟีลคล้ายเกมส่งพิซซ่าใน Roblox มีหน้าตารางอันดับให้ครูกรอกคะแนน">
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff3ff,#0e1b2b);--ink:light-dark(#14213a,#eaf3ff);--panel:light-dark(#fff,#18283d);--mute:light-dark(#5a6b85,#a9bad3);--red:#ff3b47;--yel:#ffc928;--grn:#2fbf5b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Mali,sans-serif;overflow-x:clip}
+h1,h2,button,.mitr{font-family:Mali,sans-serif}
+button{border:0;border-radius:14px;font-size:18px;padding:12px 18px;min-height:48px;cursor:pointer;font-weight:600}
+button:focus-visible,input:focus-visible{outline:3px solid #2f7bff;outline-offset:2px}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#start{max-width:880px;margin:0 auto;padding:22px 16px 30px}
+#start h1{font-size:clamp(34px,8vw,52px);line-height:1.05;margin:6px 0;color:var(--red)}
+#start .lead{color:var(--mute);margin:0 0 16px}
+.badge{display:inline-block;background:var(--yel);color:#3a2600;border-radius:99px;padding:4px 14px;font:600 15px Mali}
+.setup{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px}
+@media(max-width:700px){.setup{grid-template-columns:minmax(0,1fr)}}
+.pv{background:linear-gradient(#8fd3ff,#cdeeff);border-radius:22px;min-height:280px;position:relative;overflow:hidden}
+.pv canvas{width:100%;height:100%;display:block;position:absolute;inset:0}
+.pv span{position:absolute;left:12px;bottom:10px;font:600 14px Mali;color:#14213a;background:#fffc;border-radius:99px;padding:2px 12px}
+#f{display:grid;gap:12px;background:var(--panel);padding:18px;border-radius:22px}
+#f label{font-weight:700}
+#f input{font:17px Mali;padding:12px;border-radius:12px;border:2px solid #c7d4e6;background:transparent;color:var(--ink);width:100%}
+.opt b{display:block;font:600 15px Mali;margin-bottom:4px}
+.sw{display:flex;flex-wrap:wrap;gap:8px}
+.sw button{width:40px;height:40px;min-height:40px;padding:0;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #c7d4e6}
+.sw button[aria-pressed=true]{box-shadow:0 0 0 4px #2f7bff}
+.sw .tx{width:auto;border-radius:12px;padding:0 12px;font:600 15px Mali;background:light-dark(#eef4fb,#22344d);color:var(--ink);border:0}
+.go{background:var(--red);color:#fff;box-shadow:0 5px 0 #b01d27}
+.go:active{transform:translateY(3px);box-shadow:0 2px 0 #b01d27}
+.how{background:var(--panel);border-radius:20px;padding:16px;margin-top:14px;font-size:16px}
+.how h2{margin:0 0 8px;font-size:22px;color:var(--red)}
+.steps{margin:0 0 12px;padding-left:24px;display:grid;gap:4px}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.tips div{background:light-dark(#fff7d6,#2a3445);border-radius:14px;padding:8px 12px;font-size:15px;line-height:1.4}
+.tips b{display:block;font-size:16px}
+.how b{font-family:Mali}
+.small{font-size:14px;color:var(--mute);margin-top:12px}
+.small a{color:inherit}
+</style>
+<section id="start">
+<span class="badge">การตลาดออนไลน์ ปวช.3</span>
+<h1>ไรเดอร์ SEO</h1>
+<p class="lead">แต่งตัวไรเดอร์ รับออเดอร์ ขี่ไปส่งทั่วย่านคลองสามวา ถึงที่หมายแล้วตอบคำถาม</p>
+<div class="setup">
+<div class="pv"><canvas id="pc"></canvas><span>ไรเดอร์ของฉัน</span></div>
+<form id="f">
+<div><label for="nm">เลขที่ + ชื่อเล่น</label><input id="nm" maxlength="24" placeholder="เช่น 12 มายด์" autocomplete="off" required></div>
+<div class="opt"><b>ตัวละคร</b><div class="sw" data-k="char"></div></div>
+<div class="opt"><b>สีผม / สีขน</b><div class="sw" data-k="fur"></div></div>
+<div class="opt" id="skinopt"><b>สีผิว</b><div class="sw" data-k="skin"></div></div>
+<div class="opt"><b>เสื้อ</b><div class="sw" data-k="shirt"></div></div>
+<div class="opt"><b>รถ</b><div class="sw" data-k="bike"></div></div>
+<div class="opt"><b>หมวก / ของบนหัว</b><div class="sw" data-k="hat"></div></div>
+<button class="go" type="submit">ออกไปรับออเดอร์!</button>
+</form>
+</div>
+<div class="how">
+<h2>วิธีเล่น</h2>
+<ol class="steps"><li><b>เลือกออเดอร์</b> ที่เด้งขึ้นบนจอ</li><li><b>ขับตามลูกศรเหลือง</b> และป้ายบอกทางด้านบน</li><li><b>ถึงวงแหวนสีเขียว</b> ตอบคำถาม ตอบถูกได้เงิน</li></ol>
+<div class="tips"><div><b>ขับรถ</b>มือถือ: ลากวงกลมซ้ายล่าง<br>ปุ่มแดง = เบรก<br>คอม: ปุ่มลูกศร</div><div><b>เหรียญทอง</b>เก็บได้เหรียญละ $5</div><div><b>แผ่นสีฟ้า</b>ขี่ผ่านแล้วรถพุ่งแรง</div><div><b>น้ำมันใกล้หมด</b>แวะปั๊มสีส้ม</div><div><b>ระวังชน!</b>ชนรถหรือตึก ต้องเข้าโรงพยาบาล 5 วินาที</div></div>
+</div>
+</section>
+
+<style>
+#game{position:fixed;inset:0;background:#8fd3ff;touch-action:none;user-select:none;-webkit-user-select:none}
+#cv{display:block;width:100%;height:100%}
+.top{position:absolute;left:10px;right:10px;top:10px;display:flex;flex-wrap:wrap;gap:8px;pointer-events:none}
+.top>div{background:#1b2738e6;color:#fff;border-radius:14px;padding:6px 14px;font:600 16px Mali;display:flex;align-items:center;gap:8px}
+.top .money{color:#7dff8f;font-size:22px}
+.top .fuel{gap:6px}.fbar{width:70px;height:12px;border-radius:99px;background:#ffffff33;overflow:hidden;display:block}.fbar i{display:block;height:100%;width:100%;background:#7dff8f;transition:width .3s}
+.top .fuel.low{background:#d32f2f;animation:blink .8s infinite}@keyframes blink{50%{opacity:.55}}
+.top .order{background:#fffffff2;color:#14213a;flex:1 1 260px}
+.order small{display:block;font:400 13px Mali;color:#5a6b85}
+.top .dist{flex-basis:auto;margin:0 auto;justify-content:center;background:#ffd23f!important;color:#3a2600!important;font-size:19px;padding:6px 18px!important;border-radius:99px!important;box-shadow:0 3px 0 #c99a00}
+.toast{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);font:600 clamp(24px,6vw,42px) Mali;color:#fff;text-shadow:0 3px 0 #000a,0 0 12px #0008;pointer-events:none;text-align:center;opacity:0;transition:opacity .3s;width:90%}
+.toast.on{opacity:1}
+.er{position:absolute;inset:0;background:#b71c1ccc;display:grid;place-items:center;z-index:5;animation:flash .6s ease-in-out 3}
+@keyframes flash{50%{background:#ffffffcc}}
+.ercard{background:#fff;color:#14213a;border-radius:24px;padding:22px 26px;text-align:center;max-width:360px;margin:16px}
+.ercard h2{font:600 26px Mali;margin:8px 0 4px;color:#c62828}.ercard p{margin:0}.ercard .sm{font-size:14px;color:#5a6b85;margin-top:8px}
+.cnt{font:600 64px/1 Mali;color:#c62828;margin:10px 0 2px}
+.cross{width:64px;height:64px;margin:0 auto;position:relative}.cross::before,.cross::after{content:"";position:absolute;background:#e53935;border-radius:6px}.cross::before{left:22px;top:0;width:20px;height:64px}.cross::after{top:22px;left:0;height:20px;width:64px}
+#joy{position:absolute;left:22px;bottom:22px;width:150px;height:150px;border-radius:50%;background:#ffffff40;border:3px solid #ffffffaa;touch-action:none}
+#knob{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#ffffffdd;box-shadow:0 3px 8px #0004}
+#brake{position:absolute;right:22px;bottom:30px;width:96px;height:96px;border-radius:50%;background:#ff3b47dd;color:#fff;font:600 17px Mali;border:3px solid #fff}
+#mini{position:absolute;right:16px;bottom:140px;width:170px;height:170px;border-radius:16px;border:3px solid #fff;background:#7ccf6b;box-shadow:0 3px 8px #0004}
+@media(max-width:520px){#mini{width:130px;height:130px}}
+</style>
+<section id="game" class="hide">
+<canvas id="cv"></canvas>
+<div class="top">
+<div id="who"></div>
+<div class="money" id="money">$0</div>
+<div class="fuel" id="fuelbox"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M5 3h8a1 1 0 0 1 1 1v7h1a2 2 0 0 1 2 2v4a1 1 0 0 0 2 0V9l-2-2 1.4-1.4L21 8.2V17a3 3 0 0 1-6 0v-4h-1v7H4V4a1 1 0 0 1 1-1zm1 2v5h6V5z"/></svg><span class="fbar"><i id="fuel"></i></span></div>
+<div class="order"><span><b id="ord"></b><small id="zone"></small></span></div>
+<div class="dist" id="dist"></div>
+</div>
+<canvas id="mini" width="340" height="340"></canvas>
+<div class="toast" id="toast"></div>
+<div id="er" class="er hide"><div class="ercard"><div class="cross" aria-hidden="true"></div><h2><span id="erwhat"></span> เกิดอุบัติเหตุ</h2><p>รถพยาบาลกำลังพาไรเดอร์ไปโรงพยาบาล…</p><div class="cnt" id="ercount">5</div><p class="sm">ขับช้า ๆ ระวังรถคันอื่นด้วยนะ</p></div></div>
+<div id="joy"><div id="knob"></div></div>
+<button id="brake">เบรก</button>
+</section>
+
+<style>
+.modal{position:fixed;inset:0;background:#0009;display:grid;place-items:center;padding:16px;z-index:9}
+.box{background:var(--panel);border-radius:22px;padding:20px;max-width:620px;width:100%;max-height:92vh;overflow:auto}
+.box .door{font:600 15px Mali;color:var(--mute);margin:0 0 4px}
+.box h2{margin:0 0 14px;font-size:clamp(20px,4.6vw,26px);line-height:1.35}
+.ops{display:grid;gap:10px}
+.ops button{text-align:left;background:light-dark(#eef4fb,#22344d);color:var(--ink);font-weight:400;font-family:Mali;border:3px solid transparent}
+.ops button.ok{border-color:var(--grn);background:light-dark(#e3f9e8,#1c3d27)}
+.ops button.no{border-color:var(--red);background:light-dark(#ffe6e8,#47202a)}
+.fb{margin-top:14px;padding:12px 14px;border-radius:14px;font-size:16px}
+.fb.ok{background:light-dark(#e3f9e8,#1c3d27)}.fb.no{background:light-dark(#ffe6e8,#47202a)}
+.fb b{font-family:Mali;font-size:19px}
+.next{margin-top:14px;width:100%;background:var(--yel);color:#3a2600;box-shadow:0 5px 0 #c99a00}
+.tip{font:600 14px Mali;color:var(--mute);margin-top:8px}
+/* phone order popup */
+.phone{max-width:400px;background:#111a28;color:#fff;border-radius:34px;padding:16px;border:6px solid #2a3a52;animation:ring .5s ease-out}
+@keyframes ring{0%{transform:translateY(40px) scale(.9);opacity:0}60%{transform:translateY(-6px)}100%{transform:none;opacity:1}}
+.phone .bar{display:flex;justify-content:space-between;font:600 13px Mali;opacity:.7;margin-bottom:8px}
+.phone h2{font:600 24px Mali;margin:2px 0 4px;color:#ffd23f}
+.phone p{margin:0 0 12px;opacity:.85;font-size:15px}
+.oc{display:grid;gap:10px}
+.oc button{background:#fff;color:#14213a;text-align:left;border-radius:18px;padding:12px 14px;font-weight:400;font-family:Mali;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center}
+.oc .fd{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font:600 12px Mali;color:#fff;text-align:center;line-height:1.1}
+.oc b{font-family:Mali;font-size:17px;display:block}
+.oc small{color:#5a6b85}
+.oc .pay{font:600 20px Mali;color:#1b7a36;text-align:right}
+.oc .pay small{display:block;font:400 12px Mali}
+</style>
+<div class="modal hide" id="om"><div class="phone">
+<div class="bar"><span>ไรเดอร์ SEO</span><span id="clock"></span></div>
+<h2>มีออเดอร์ใหม่เด้ง!</h2>
+<p id="ohint">เลือกรับ 1 ออเดอร์ ยิ่งไกลค่าส่งยิ่งสูง</p>
+<div class="oc" id="oc"></div>
+</div></div>
+
+<div class="modal hide" id="qm"><div class="box">
+<p class="door" id="door"></p>
+<h2 id="qt"></h2>
+<div class="ops" id="ops"></div>
+<p class="tip" id="tipline"></p>
+<div class="fb hide" id="fb"></div>
+<button class="next hide" id="nx">รับออเดอร์ต่อไป</button>
+</div></div>
+
+<style>
+#end{max-width:640px;margin:0 auto;padding:30px 16px;text-align:center}
+.sum{text-align:left;margin-top:18px}.sum h2{font-size:26px;margin:0 0 6px;color:var(--red)}.sum h3{font:600 18px Mali;margin:16px 0 6px;background:var(--yel);color:#3a2600;display:inline-block;padding:2px 12px;border-radius:99px}
+.sum dl{margin:0;display:grid;gap:6px}.sum dl div{background:var(--panel);border-radius:14px;padding:8px 12px}.sum dt{font:600 17px Mali;color:#2f7bff}.sum dd{margin:0;font-size:16px}
+.sum ol{background:var(--panel);border-radius:14px;padding:10px 12px 10px 34px;margin:0;font-size:15px}.sum ol li{margin:4px 0}.sum .ok{color:#1b7a36;font-weight:700}.sum .no{color:#d32f2f;font-weight:700}
+#end h1{font-size:clamp(30px,7vw,44px);margin:6px 0;color:var(--red)}
+.big{font:600 clamp(48px,12vw,72px)/1 Mali;color:var(--grn);margin:10px 0}
+.stat{background:var(--panel);border-radius:18px;padding:16px;margin:14px 0;font-size:18px}
+</style>
+<section id="end" class="hide">
+<span class="badge">ส่งครบทุกออเดอร์</span>
+<h1 id="endname"></h1>
+<div class="big" id="endmoney"></div>
+<div class="stat" id="endstat"></div>
+<p class="small">แคปหน้าจอนี้ ส่งในกลุ่ม LINE ของห้อง</p>
+<div class="sum"><h2>สรุปความรู้</h2><h3>SEO (บทที่ 4)</h3><dl id="sumA"></dl><h3>ทบทวนบทที่ 1–3</h3><dl id="sumB"></dl><h3>ข้อที่ฉันตอบ</h3><ol id="mylog"></ol></div>
+</section>
+
+<style>
+#board{max-width:1100px;margin:0 auto;padding:20px 16px}
+#board h1{font-size:clamp(32px,6vw,50px);line-height:1.05;margin:0 0 4px;color:var(--red)}
+#board .sub{color:var(--mute);margin:0 0 16px}
+.bf{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.bf input{font:18px Mali;padding:10px 12px;border-radius:12px;border:2px solid #c7d4e6;background:var(--panel);color:var(--ink);flex:1 1 160px}
+.rows{display:grid;gap:8px}
+.r{display:grid;grid-template-columns:54px minmax(0,1fr) auto auto;gap:12px;align-items:center;background:var(--panel);border-radius:16px;padding:10px 16px;font-size:20px}
+.r .n{font:600 26px Mali;text-align:center}
+.r:nth-child(1){background:#ffe58a;color:#3a2600}.r:nth-child(2){background:#e3e9f2;color:#14213a}.r:nth-child(3){background:#ffd2b0;color:#3a1a00}
+.r .m{font:600 26px Mali;color:var(--grn)}.r:nth-child(-n+3) .m{color:#1b7a36}
+.r .bar{height:8px;background:#0001;border-radius:99px;margin-top:4px;overflow:hidden}.r .bar i{display:block;height:100%;background:var(--red)}
+.r .x{background:transparent;color:inherit;opacity:.6;font-size:15px;min-height:40px;padding:6px 10px}
+.empty{background:var(--panel);border-radius:16px;padding:24px;text-align:center;color:var(--mute)}
+</style>
+<section id="board" class="hide">
+<h1>ตารางอันดับไรเดอร์</h1>
+<p class="sub" id="bsub">นักเรียนส่งรูปหน้าจอยอดเงินในกลุ่ม LINE แล้วครูกรอกที่นี่ อันดับจะเรียงให้เอง</p>
+<form id="bf" class="bf"><input id="bn" placeholder="เลขที่ + ชื่อเล่น" maxlength="24" required><input id="bm" type="number" inputmode="numeric" placeholder="ยอดเงิน" min="0" max="5000" required><button class="go" type="submit">เพิ่ม</button></form>
+<div class="rows" id="rows"></div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+if(window.THREE&&THREE.ColorManagement)THREE.ColorManagement.legacyMode=false;
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+// ---------- questions: [question, correct, wrong1, wrong2, wrong3, explanation]
+const SEO=[
+["ร้านตั้งชื่อรูปบนเว็บว่า IMG_0012 ทำให้ Google ไม่รู้ว่าเป็นรูปอะไร ต้องแก้ด้วยอะไร","Alt Text","Backlink","https","Google Ads","Alt Text = ป้ายชื่อรูป บอก Google ว่ารูปนี้คือรูปอะไร เช่น “ชานมไข่มุกบราวน์ชูการ์”"],
+["เพจรีวิวอาหารชื่อดังเขียนถึงร้านเรา แล้วแปะลิงก์มาที่ร้าน เรียกว่าอะไร","Backlink","Alt Text","Keyword","Crawl Bot","Backlink = เว็บอื่นแปะลิงก์มาหาร้านเรา เหมือนเพื่อนแท็กร้าน ยิ่งเพจดัง Google ยิ่งเชื่อ"],
+["เจ้าของร้านไปเขียนบทความ “5 เมนูคลายร้อน” ลงเว็บของคนอื่น แล้วฝากลิงก์ร้านไว้ เรียกว่าอะไร","Guest Posting","On-Page","Technical","Local SEO","Guest แปลว่าแขก = ไปเป็นแขกเขียนบทความในเว็บของคนอื่น"],
+["เว็บร้านไม่มีรูปแม่กุญแจ ลูกค้าไม่กล้ากรอกที่อยู่ ร้านควรทำอะไร","ทำให้เว็บเป็น https","ซื้อโฆษณาเพิ่ม","เขียนรีวิวร้านตัวเอง","เปลี่ยนชื่อร้าน","https มีรูปแม่กุญแจ = เว็บปลอดภัย ข้อมูลไม่ถูกขโมย จำว่า s = safe"],
+["หุ่นยนต์ของ Google ที่คลานเข้าไปอ่านทุกเว็บ แล้วกลับไปรายงาน ชื่ออะไร","Crawl Bot","Alt Text","Affiliate","CRM","Crawl แปลว่าคลาน Crawl Bot คือหุ่นยนต์สำรวจเว็บของ Google"],
+["ร้านข้าวมันไก่ในคลองสามวา อยากให้คนแถวนั้นค้นใน Google Maps แล้วเจอร้าน พร้อมเวลาเปิด–ปิด ควรใช้อะไร","Google My Business","Guest Posting","Backlink","E-mail","Google My Business = ลงร้านในแผนที่ Google ให้คนแถวร้านค้นเจอ"],
+["การทำให้คนที่อยู่ใกล้ร้าน ค้นแล้วเจอร้านเรา เรียกว่าอะไร","Local SEO","Technical SEO","Guest Posting","Google Ads","Local แปลว่าท้องถิ่น Local SEO = ทำให้คนแถวร้านค้นเจอ"],
+["SEO 7 ขั้น ขั้นแรกสุดคืออะไร","รู้ว่าลูกค้าเราคือใคร","ให้เว็บอื่นแปะลิงก์มา","ทำเว็บให้ใช้ง่าย","แต่งเว็บร้านเรา","ต้องรู้ก่อนว่าลูกค้าคือใคร ถึงจะรู้ว่าเขาพิมพ์ค้นคำว่าอะไร"],
+["ร้านตั้งชื่อหน้าเว็บว่า “ชานมไข่มุก คลองสามวา” เป็น SEO เรื่องไหน","ร้านทำเอง (On-Page)","คนอื่นช่วยบอก (Off-Page)","เว็บใช้ง่าย (Technical)","Google Ads","ร้านแต่งเว็บของตัวเอง = ร้านทำเอง (On-Page)"],
+["ลูกค้ารีวิวร้าน แล้วแชร์ลิงก์ร้านต่อใน Facebook เป็น SEO เรื่องไหน","คนอื่นช่วยบอก (Off-Page)","ร้านทำเอง (On-Page)","เว็บใช้ง่าย (Technical)","Alt Text","เกิดนอกเว็บร้าน คนอื่นเป็นคนทำ = Off-Page"],
+["เว็บร้านเปิดช้ามาก เปิดในมือถือแล้วตัวหนังสือเพี้ยน ต้องแก้ SEO เรื่องไหน","เว็บใช้ง่าย (Technical)","คนอื่นช่วยบอก (Off-Page)","Backlink","Guest Posting","เว็บต้องเปิดไว ปลอดภัย เปิดในมือถือได้ = Technical"],
+["ลูกค้าพิมพ์ว่า “คาเฟ่ใกล้ฉัน” ใน Google คำที่พิมพ์นี้เรียกว่าอะไร","Keyword (คำค้น)","Backlink","Crawl Bot","Alt Text","Keyword = คำที่ลูกค้าพิมพ์หา ร้านควรใส่คำนี้ในเว็บ"]];
+const OLD=[
+["ร้านเก็บประวัติการซื้อ แล้วส่งคูปองขอบคุณให้ลูกค้าที่ซื้อบ่อย เป็นองค์ประกอบใด","CRM","Branding","SEO","Marketplace","CRM = ดูแลความสัมพันธ์กับลูกค้า ให้กลับมาซื้อซ้ำ"],
+["ร้านครีมกันแดดโพสต์ “วิธีเลือกครีมกันแดดให้เหมาะกับผิว” โดยไม่ขายตรง ๆ เป็นการตลาดแบบใด","Content Marketing","Affiliate Marketing","Google Ads","Marketplace","Content Marketing ไม่เน้นขายตรง ๆ แต่ให้ความรู้ สร้างความน่าเชื่อถือ"],
+["นักศึกษาติดลิงก์ตะกร้าสินค้าในคลิป ได้ค่าคอมเมื่อมีคนกดซื้อผ่านลิงก์ เป็นการตลาดแบบใด","Affiliate Marketing","Influencer Marketing","SEO","CRM","Affiliate = นายหน้า ได้ค่าคอมมิชชันเมื่อขายได้"],
+["ค้นใน Google แล้วร้านขึ้นบนสุด มีคำว่า “ได้รับการสนับสนุน” และจ่ายเงินทุกครั้งที่มีคนคลิก คืออะไร","Google Ads","SEO","Local SEO","Backlink","ได้รับการสนับสนุน = จ่ายเงินโฆษณา (Google Ads) ส่วน SEO ขึ้นมาเองไม่ต้องจ่าย"],
+["แอปช้อปปิ้งแสดง “สินค้าที่คุณอาจชอบ” ตามที่เราเคยกดดู ตรงกับ P ตัวใดใน 6Ps","Personalization","Privacy","Price","Place","Personalization = เสนอสินค้าให้ตรงกับความสนใจของแต่ละคน"],
+["ร้านส่งโปรโมชันทางข้อความ เฉพาะลูกค้าที่กดยินยอมรับข่าวสารไว้ ตรงกับ P ตัวใด","Privacy","Promotion","Product","Price","Privacy = เคารพข้อมูลส่วนตัวของลูกค้า ส่งเฉพาะคนที่ยินยอม"],
+["ร้านไลฟ์สดแจกโค้ดลด 20% เฉพาะวัน 12.12 ตรงกับ P ตัวใด","Promotion","Place","Privacy","Product","Promotion = การส่งเสริมการขาย เช่น โค้ดลด ของแถม"],
+["ร้านเปิดขายทั้งใน Shopee, Lazada และ LINE OA ส่งถึงบ้าน ตรงกับ P ตัวใด","Place","Price","Promotion","Personalization","Place = ช่องทางการจัดจำหน่าย ที่ลูกค้าซื้อได้"],
+["คาเฟ่ใช้โลโก้ สีประจำร้าน และตัวการ์ตูนเดิมทุกโพสต์ จนลูกค้าเห็นแล้วจำได้ทันที เป็นองค์ประกอบใด","Branding","CRM","Search","Affiliate","Branding = สร้างภาพจำของแบรนด์"],
+["ร้านจ้างดาราที่มีผู้ติดตามหลักล้านมารีวิวสินค้า เป็นการตลาดแบบใด","Influencer Marketing","Affiliate Marketing","SEO","E-mail Marketing","Influencer = ใช้คนมีชื่อเสียง มีผู้ติดตามเยอะ ช่วยรีวิว"],
+["Shopee และ Lazada ที่ร้านหลายร้านมาเปิดขายรวมกัน เรียกว่าอะไร","Marketplace","Search Engine","Crawl Bot","Branding","Marketplace = ตลาดกลางออนไลน์ มีร้านค้ามาขายรวมกัน"]];
+const FOOD=[["ชานมไข่มุก","#8d5a3b"],["พิซซ่า","#e8572a"],["ข้าวมันไก่","#d9a400"],["ส้มตำ","#2fbf5b"],["ชาเขียว","#5a9e3a"],["ไก่ทอด","#c0761f"],["ราเมง","#d64545"],["โกโก้","#6b3f2a"],["เค้กส้ม","#ff8a3d"],["น้ำปั่น","#e0447a"],["เบอร์เกอร์","#b5651d"],["หมูกระทะ","#c23b22"]];
+// ---------- places near the college (positions on the game map are made up)
+const PL=[
+["แฟชั่นไอส์แลนด์","mall",0xe91e63],["เดอะ พรอมานาด","mall",0x7e57c2],["JAS Green Village คู้บอน","mall",0x43a047],
+["Big C หทัยราษฎร์","store",0xe53935],["แม็คโคร เลียบคลองสอง","store",0xc62828],["LK2 Plaza","store",0x3949ab],
+["ซาฟารีเวิลด์","park",0xff8f00],["สวนวารีภิรมย์","park",0x2e7d32],
+["วัดพระยาสุเรนทร์","temple",0xf9a825],["ตลาดน้ำบึงพระยาสุเรนทร์","market",0x00897b],
+["Farm Sabai Cafe","cafe",0x6d9f3c],["ภูดอย Cafe & Craft","cafe",0xa1887f],["Cozy Space Cafe","cafe",0xf4a261],["SIT UNDER TREE Coffee","cafe",0x8d6e63]];
+// ---------- look
+const CHARS=["ผู้หญิง","ผู้ชาย","แมว","หมา","กระต่าย","แพนด้า","หมี","เป็ด"];
+const LOOK={char:CHARS,fur:["#3b2a20","#f2c14e","#ff9e5e","#f5f5f5","#9aa5b1","#c47a4a","#ff8fb6","#6b4fbb"],skin:["#ffe0c2","#f1c27d","#d39b6a","#a86b45","#6b4226"],shirt:["#3ec6e0","#2fbf5b","#ff8a3d","#8e44ad","#ffffff","#ff3b47","#ffd23f"],bike:["#ff3b47","#2f7bff","#ffd23f","#2fbf5b","#ff7ad9","#1b1b1b","#ffffff"],hat:["ไม่มี","หมวกกันน็อก","หมวกแก๊ป","มงกุฎ","ดอกไม้","โบว์"]};
+let me={char:0,fur:0,skin:0,shirt:0,bike:0,hat:1};try{me=Object.assign(me,JSON.parse(localStorage.getItem("riderLook2")||"{}"))}catch(e){}
+const col=k=>LOOK[k][me[k]]||LOOK[k][0];
+const isHuman=()=>me.char<2;
+// ---------- state
+const N=12,NSEO=7;
+let st={name:"",money:0,right:0,coins:0,done:0,asking:false,t0:0,started:false,job:null,seoQ:shuffle(SEO),oldQ:shuffle(OLD)};
+const R=[-200,-120,-40,40,120,200],RW=12,HALF=RW/2,LIM=208;
+const three=()=>!!window.THREE;
+let scene,cam,ren,bike,rider,arrow,ring,coins=[],pads=[],places=[];
+const keys={};let joy={x:0,y:0},brake=false;
+const car={x:0,z:-40,h:Math.PI/2,v:0,boost:0};
+function lab(text,bg,fg,w=512,h=128,fs=56){const c=document.createElement("canvas");c.width=w;c.height=h;const g=c.getContext("2d");g.font=`700 ${fs}px Mali, sans-serif`;const tw=Math.min(w-20,g.measureText(text).width+60);g.fillStyle=bg;g.beginPath();g.roundRect((w-tw)/2,8,tw,h-16,28);g.fill();g.fillStyle=fg;g.textAlign="center";g.textBaseline="middle";g.fillText(text,w/2,h/2+4,w-40);const t=new THREE.CanvasTexture(c);const s=new THREE.Sprite(new THREE.SpriteMaterial({map:t,depthTest:false,transparent:true}));s.scale.set(w/26,h/26,1);s.renderOrder=5;return s}
+function box(w,h,d,c,x,y,z,p){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),new THREE.MeshLambertMaterial({color:c}));m.position.set(x,y,z);(p||scene).add(m);return m}
+const skinVis=()=>$("skinopt").classList.toggle("hide",!isHuman());
+// ---------- preview on start screen
+let pren,pscene,pcam,pmodel;
+function pvInit(){if(!three())return;const c=$("pc");pren=new THREE.WebGLRenderer({canvas:c,antialias:true,alpha:true});pren.setPixelRatio(Math.min(devicePixelRatio,2));
+  pren.outputEncoding=THREE.sRGBEncoding;pren.toneMapping=THREE.ACESFilmicToneMapping;pscene=new THREE.Scene();pscene.add(new THREE.HemisphereLight(0xffffff,0x88aa88,1.1));const d=new THREE.DirectionalLight(0xffffff,1.6);d.position.set(5,10,8);pscene.add(d);
+  pcam=new THREE.PerspectiveCamera(35,1,0.1,100);pcam.position.set(7,6,9.5);pcam.lookAt(0,3,0);
+  const fl=new THREE.Mesh(new THREE.CylinderGeometry(4,4,0.3,32),new THREE.MeshToonMaterial({color:0x8fd67a,gradientMap:grad()}));fl.position.y=-0.15;pscene.add(fl);
+  pvBuild();const loop=t=>{if(!$("start").classList.contains("hide")){const r=c.getBoundingClientRect();if(r.width){pren.setSize(r.width,r.height,false);pcam.aspect=r.width/r.height;pcam.updateProjectionMatrix()}pmodel.rotation.y=t/1600;pren.render(pscene,pcam)}requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+function pvBuild(){if(!pscene)return;if(pmodel)pscene.remove(pmodel);pmodel=makeRider();pscene.add(pmodel)}
+document.querySelectorAll(".sw").forEach(el=>{const k=el.dataset.k;LOOK[k].forEach((v,i)=>{const b=document.createElement("button");b.type="button";
+  if(k==="hat"||k==="char"){b.className="tx";b.textContent=v}else{b.style.background=v;b.setAttribute("aria-label",k+" "+(i+1))}
+  b.setAttribute("aria-pressed",String(me[k]===i));b.onclick=()=>{me[k]=i;[...el.children].forEach((x,j)=>x.setAttribute("aria-pressed",String(j===i)));try{localStorage.setItem("riderLook2",JSON.stringify(me))}catch(e){}skinVis();pvBuild()};el.appendChild(b)})});
+// ---------- toon materials (soft cartoon look)
+let GRAD=null;const MAT={};
+function grad(){if(GRAD)return GRAD;const d=new Uint8Array([90,90,90,255,170,170,170,255,235,235,235,255,255,255,255,255]);GRAD=new THREE.DataTexture(d,4,1,THREE.RGBAFormat);GRAD.minFilter=GRAD.magFilter=THREE.NearestFilter;GRAD.needsUpdate=true;return GRAD}
+function T(c){const k=String(c);if(!MAT[k])MAT[k]=new THREE.MeshStandardMaterial({color:c,roughness:0.75,metalness:0.05});return MAT[k]}
+function mesh(geo,c,x=0,y=0,z=0,p){const m=new THREE.Mesh(geo,T(c));m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;if(p)p.add(m);return m}
+const G={};const geo=(k,f)=>G[k]||(G[k]=f());
+const BX=(w,h,d)=>geo(`b${w}_${h}_${d}`,()=>new THREE.BoxGeometry(w,h,d));
+const SP=(r,s=16)=>geo(`s${r}_${s}`,()=>new THREE.SphereGeometry(r,s,Math.round(s*0.75)));
+const CAP=(r,l)=>geo(`c${r}_${l}`,()=>new THREE.CapsuleGeometry(r,l,6,12));
+const CY=(a,b,h,s=16)=>geo(`y${a}_${b}_${h}_${s}`,()=>new THREE.CylinderGeometry(a,b,h,s));
+const CO=(r,h,s=12)=>geo(`o${r}_${h}_${s}`,()=>new THREE.ConeGeometry(r,h,s));
+// ---------- rider (chibi style: big round head)
+function makeRider(){
+  const g=new THREE.Group(),b=new THREE.Group();g.add(b);g.userData.bike=b;
+  const bc=col("bike");
+  // scooter
+  const body=mesh(CAP(0.75,2.4),bc,0,1.25,0,b);body.rotation.x=Math.PI/2;
+  mesh(CAP(0.55,1.1),0x2b2b2b,0,1.95,-0.5,b).rotation.x=Math.PI/2;
+  const fr=mesh(CAP(0.55,1.2),bc,0,2.2,1.55,b);fr.rotation.x=0.35;
+  [1.55,-1.45].forEach(z=>{const w=mesh(CY(0.68,0.68,0.55,18),0x222222,0,0.7,z,b);w.rotation.z=Math.PI/2;mesh(CY(0.3,0.3,0.6,12),0xcfd8dc,0,0.7,z,b).rotation.z=Math.PI/2});
+  mesh(CY(0.09,0.09,2,8),0x90a4ae,0,3.1,1.85,b).rotation.z=Math.PI/2;
+  mesh(SP(0.28,12),0xfff59d,0,2.5,2.2,b);
+  // delivery box
+  const bx=new THREE.Group();bx.position.set(0,3.05,-1.75);b.add(bx);
+  mesh(BX(2,1.8,2),0xff3b47,0,0,0,bx);mesh(BX(2.05,0.3,2.05),0xffffff,0,0.55,0,bx);mesh(BX(0.9,0.9,0.05),0xffd23f,0,0,-1.03,bx);
+  // body
+  const p=new THREE.Group();g.add(p);g.userData.body=p;
+  const human=isHuman(),skin=human?col("skin"):col("fur"),fur=col("fur"),shirt=col("shirt");
+  mesh(CAP(0.62,0.8),shirt,0,3.25,0.2,p);
+  [-0.32,0.32].forEach(x=>{const l=mesh(CAP(0.26,0.6),human?0x1f3a5f:fur,x,2.35,0.7,p);l.rotation.x=1.2});
+  [-0.72,0.72].forEach(x=>{const a=mesh(CAP(0.22,0.8),shirt,x,3.4,0.85,p);a.rotation.x=1.25;a.rotation.z=x>0?-0.15:0.15;mesh(SP(0.24,10),skin,x*0.95,3.25,1.45,p)});
+  const hd=new THREE.Group();hd.position.set(0,4.85,0.2);p.add(hd);g.userData.head=hd;
+  const c=me.char;
+  const head=mesh(SP(1.05,20),skin,0,0,0,hd);
+  const eye=(x,y=0.12,z=0.92)=>{mesh(SP(0.15,10),0x1b1b1b,x,y,z,hd);mesh(SP(0.05,6),0xffffff,x+0.05,y+0.06,z+0.12,hd)};
+  const blush=x=>{const m=mesh(SP(0.16,8),0xff8fa3,x,-0.2,0.86,hd);m.scale.set(1,0.5,0.3)};
+  if(human){eye(-0.34);eye(0.34);blush(-0.6);blush(0.6);mesh(SP(0.07,6),0xc0605a,0,-0.3,1.02,hd);
+    const hair=mesh(SP(1.12,20),fur,0,0.18,-0.1,hd);hair.scale.set(1,0.85,1);
+    if(c===0){mesh(CAP(0.45,1.3),fur,-0.85,-0.9,-0.35,hd);mesh(CAP(0.45,1.3),fur,0.85,-0.9,-0.35,hd);mesh(CAP(0.55,1),fur,0,-0.8,-0.75,hd)}
+    else{const f=mesh(SP(0.5,10),fur,0.35,0.75,0.55,hd);f.scale.set(1.4,0.5,0.8)}}
+  else{
+    eye(-0.36,0.15);eye(0.36,0.15);blush(-0.62);blush(0.62);
+    const snout=(cc,s=1)=>{const m=mesh(SP(0.42*s,12),cc,0,-0.28,0.85,hd);m.scale.set(1.2,0.8,0.7);mesh(SP(0.13,8),0x2b1b1b,0,-0.12,1.12,hd)};
+    if(c===2){[-0.55,0.55].forEach(x=>{const e=mesh(CO(0.35,0.75,4),fur,x,0.95,0,hd);e.rotation.z=x>0?-0.3:0.3;mesh(CO(0.2,0.45,4),0xff8fb6,x*0.98,0.92,0.08,hd).rotation.z=x>0?-0.3:0.3});snout(0xffffff,0.8);
+      [-1,1].forEach(s=>[0,1].forEach(k=>{const w=mesh(BX(0.6,0.03,0.03),0x333333,s*0.62,-0.25-k*0.12,0.9,hd);w.rotation.z=s*(0.15-k*0.25)}))}
+    if(c===3){[-0.95,0.95].forEach(x=>{const e=mesh(CAP(0.28,0.7),0x6b4226,x,-0.1,-0.05,hd);e.rotation.z=x>0?-0.25:0.25});snout(0xfff3e0,1.05);mesh(SP(0.12,8),0xff6f91,0,-0.55,1.02,hd)}
+    if(c===4){[-0.35,0.35].forEach(x=>{const e=mesh(CAP(0.22,1.3),fur,x,1.55,-0.05,hd);e.rotation.z=x>0?-0.12:0.12;mesh(CAP(0.11,1.1),0xff8fb6,x,1.55,0.12,hd).rotation.z=x>0?-0.12:0.12});snout(0xffffff,0.75)}
+    if(c===5){head.material=T(0xffffff);[-0.75,0.75].forEach(x=>{mesh(SP(0.32,10),0x1b1b1b,x,0.85,-0.05,hd);const p2=mesh(SP(0.3,10),0x1b1b1b,x*0.48,0.1,0.82,hd);p2.scale.set(1,1.2,0.5)});eye(-0.36,0.15,0.98);eye(0.36,0.15,0.98);snout(0xffffff,0.8)}
+    if(c===6){[-0.75,0.75].forEach(x=>{mesh(SP(0.34,10),fur,x,0.85,-0.05,hd);mesh(SP(0.18,8),0xffc9a3,x,0.87,0.1,hd)});snout(0xffe0b2,0.95)}
+    if(c===7){const bk=mesh(SP(0.38,12),0xff9800,0,-0.3,0.95,hd);bk.scale.set(1.5,0.55,1.1);const tf=mesh(SP(0.22,8),fur,0,1.05,0.1,hd);tf.scale.set(0.6,1.4,0.6)}
+  }
+  const h=me.hat;
+  if(h===1){const hm=mesh(SP(1.18,20),col("bike"),0,0.2,-0.05,hd);hm.scale.set(1,0.82,1);mesh(BX(1.6,0.12,0.6),0xffffff,0,0.75,0.75,hd)}
+  if(h===2){const cp=mesh(SP(1.1,18),col("shirt"),0,0.42,0,hd);cp.scale.set(1,0.62,1);const br=mesh(CY(0.75,0.75,0.08,16),col("shirt"),0,0.45,0.85,hd);br.scale.set(1,1,0.8)}
+  if(h===3){mesh(CY(0.6,0.6,0.35,14),0xffd23f,0,1.12,0,hd);for(let i=0;i<6;i++){const a=i/6*Math.PI*2;mesh(CO(0.13,0.4,6),0xffd23f,Math.sin(a)*0.55,1.45,Math.cos(a)*0.55,hd)};mesh(SP(0.12,8),0xe91e63,0,1.15,0.6,hd)}
+  if(h===4){for(let i=0;i<5;i++){const a=i/5*Math.PI*2;mesh(SP(0.18,8),0xff7ad9,0.55+Math.sin(a)*0.2,0.85+Math.cos(a)*0.2,0.45,hd)};mesh(SP(0.13,8),0xffd23f,0.55,0.85,0.55,hd)}
+  if(h===5){[-0.28,0.28].forEach(x=>{const r=mesh(SP(0.3,10),0xff3b6b,x,1.05,0,hd);r.scale.set(1.2,0.8,0.5)});mesh(SP(0.15,8),0xff3b6b,0,1.05,0,hd)}
+  return g;
+}
+// ---------- textures
+function winTex(){const c=document.createElement("canvas");c.width=64;c.height=64;const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,64,64);x.fillStyle="#bfe3ff";for(let i=0;i<2;i++)for(let j=0;j<2;j++)x.fillRect(8+i*30,8+j*30,20,18);x.fillStyle="#ffffff88";for(let i=0;i<2;i++)for(let j=0;j<2;j++)x.fillRect(10+i*30,10+j*30,6,6);const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;return t}
+function skyTex(){const c=document.createElement("canvas");c.width=2;c.height=256;const x=c.getContext("2d");const g=x.createLinearGradient(0,0,0,256);g.addColorStop(0,"#4aa8ff");g.addColorStop(0.6,"#a6dcff");g.addColorStop(1,"#ffe9c7");x.fillStyle=g;x.fillRect(0,0,2,256);const t=new THREE.CanvasTexture(c);return t}
+function noiseTex(base,spread,n=128,rep=1,lines){const c=document.createElement("canvas");c.width=c.height=n;const x=c.getContext("2d");x.fillStyle=base;x.fillRect(0,0,n,n);
+  for(let i=0;i<n*n/6;i++){const v=Math.random()*spread-spread/2;x.fillStyle=v>0?`rgba(255,255,255,${v/255})`:`rgba(0,0,0,${-v/255})`;x.fillRect(Math.random()*n,Math.random()*n,2,2)}
+  if(lines){x.strokeStyle="rgba(0,0,0,.12)";x.lineWidth=2;for(let i=0;i<=n;i+=n/4){x.beginPath();x.moveTo(i,0);x.lineTo(i,n);x.stroke();x.beginPath();x.moveTo(0,i);x.lineTo(n,i);x.stroke()}}
+  const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(rep,rep);if(THREE.sRGBEncoding)t.encoding=THREE.sRGBEncoding;return t}
+function texMat(base,spread,rx,ry,lines,rough=0.95){const t=noiseTex(base,spread,128,1,lines);t.repeat.set(rx,ry);return new THREE.MeshStandardMaterial({map:t,roughness:rough,metalness:0})}
+// ---------- traffic lights & cars
+const lights=[],npcs=[];
+function trafficLight(x,z,ns){// overhead signal: pole on the corner, arm over the road, lamps on both faces
+  const g=new THREE.Group();g.position.set(x,0,z);g.rotation.y=ns?0:-Math.PI/2;scene.add(g);
+  mesh(CY(0.25,0.3,9,10),0x37474f,0,4.5,0,g);const arm=mesh(BX(7,0.35,0.35),0x37474f,-3.5,8.8,0,g);
+  const h=new THREE.Group();h.position.set(-5.2,7.6,0);g.add(h);mesh(BX(3.6,1.3,0.9),0x1b1f24,0,0,0,h);
+  const L=[];[0xff1744,0xffc400,0x00e676].forEach((c,i)=>{const m=new THREE.MeshStandardMaterial({color:0x222222,emissive:c,emissiveIntensity:0.05});
+    [0.5,-0.5].forEach(s=>{const l=new THREE.Mesh(SP(0.42,12),m);l.position.set(-1.15+i*1.15,0,s);l.scale.z=0.5;h.add(l);const v=mesh(BX(0.9,0.15,0.5),0x1b1f24,-1.15+i*1.15,0.5,s*1.4,h)});L.push({material:m})});
+  lights.push({L,ns})}
+function npcCar(){const g=new THREE.Group();const c=[0xffffff,0x263238,0xc62828,0x1565c0,0x9e9e9e,0xfdd835,0x2e7d32][Math.floor(Math.random()*7)];
+  mesh(BX(2.6,1.2,5),c,0,1.1,0,g);mesh(BX(2.3,1,2.6),0x90caf9,0,2.15,-0.2,g);mesh(BX(2.4,0.15,2.7),c,0,2.7,-0.2,g);
+  [[-1.2,1.6],[1.2,1.6],[-1.2,-1.6],[1.2,-1.6]].forEach(([a,b])=>{const w=mesh(CY(0.5,0.5,0.4,12),0x111111,a,0.55,b,g);w.rotation.z=Math.PI/2});
+  [-0.8,0.8].forEach(a=>{mesh(BX(0.5,0.3,0.1),0xfff9c4,a,1.3,2.52,g);mesh(BX(0.5,0.3,0.1),0xd50000,a,1.3,-2.52,g)});
+  scene.add(g);const ax=Math.random()<0.5,road=R[1+Math.floor(Math.random()*4)],dir=Math.random()<0.5?1:-1;
+  npcs.push({g,ax,road,dir,t:(Math.random()*2-1)*LIM,v:10+Math.random()*6})}
+function lightState(ns,tt){const ph=tt%16;const nsGreen=ph<6,nsYel=ph>=6&&ph<8,ewGreen=ph>=8&&ph<14;return ns?(nsGreen?2:nsYel?1:0):(ewGreen?2:(ph>=14?1:0))}
+function updWorld(dt,tt){lights.forEach(l=>{const s=lightState(l.ns,tt);l.L.forEach((m,i)=>{const on=(s===0&&i===0)||(s===1&&i===1)||(s===2&&i===2);m.material.emissiveIntensity=on?3:0.04;m.material.color.setHex(on?0xffffff:0x222222)})});
+  npcs.forEach(n=>{const ns=!n.ax;const s=lightState(ns,tt);const nextI=R.find(r=>(r-n.t)*n.dir>4&&(r-n.t)*n.dir<12);let v=n.v;if(nextI!==undefined&&s!==2)v=0;
+    const near=Math.hypot((n.ax?n.t:n.road+n.dir*-3)-car.x,(n.ax?n.road+n.dir*3:n.t)-car.z)<7&&((n.ax?car.x-n.t:car.z-n.t)*n.dir>0);if(near)v=0;
+    n.t+=v*n.dir*dt;if(n.t>LIM)n.t=-LIM;if(n.t<-LIM)n.t=LIM;
+    if(n.ax){n.g.position.set(n.t,0,n.road+n.dir*3);n.g.rotation.y=n.dir>0?Math.PI/2:-Math.PI/2}else{n.g.position.set(n.road-n.dir*3,0,n.t);n.g.rotation.y=n.dir>0?0:Math.PI}})}
+// ---------- world
+const inBlock=(x,z)=>{for(let i=0;i<5;i++)for(let j=0;j<5;j++){const a=R[i]+HALF+9,b=R[i+1]-HALF-9,c=R[j]+HALF+9,d=R[j+1]-HALF-9;if(x>a&&x<b&&z>c&&z<d)return true}return false};
+let sun,WT;
+function building(w,h,d,c,x,z,p){const m=new THREE.Mesh(BX(w,h,d),new THREE.MeshStandardMaterial({color:c,roughness:0.6,metalness:0.1,map:WT}));
+  m.material.map=WT.clone();m.material.map.needsUpdate=true;m.material.map.repeat.set(Math.max(1,Math.round(w/5)),Math.max(1,Math.round(h/5)));
+  m.position.set(x,h/2+0.4,z);m.castShadow=m.receiveShadow=true;(p||scene).add(m);mesh(BX(w+0.6,0.8,d+0.6),0xffffff,x,h+0.8,z,p||scene);return m}
+function tree(x,z,s=1){mesh(CY(0.35*s,0.5*s,3*s,8),0x8b5a2b,x,1.9*s,z,scene);const c=[0x3fae4f,0x58c15c,0x2f9444][Math.floor(Math.random()*3)];mesh(SP(2.3*s,12),c,x,4.6*s,z,scene);mesh(SP(1.6*s,10),c,x+1.1*s,5.6*s,z+0.4*s,scene);mesh(SP(1.5*s,10),c,x-1*s,5.4*s,z-0.6*s,scene)}
+function lamp(x,z){mesh(CY(0.15,0.2,6,8),0x455a64,x,3.4,z,scene);mesh(SP(0.45,10),0xfff59d,x,6.5,z,scene)}
+function landmark(type,c,cx,cz,name){
+  const g=new THREE.Group();g.position.set(cx,0,cz);scene.add(g);let top=16;
+  if(type==="mall"){building(34,14,20,c,0,-14,g);const dm=mesh(SP(7,24),0xbbdefb,0,15,-14,g);dm.scale.y=0.6;mesh(BX(14,5,1),0xffffff,0,3,-3.6,g);top=24}
+  if(type==="store"){building(30,10,18,c,0,-15,g);mesh(BX(30.5,2.4,1),0xffd23f,0,8.2,-5.9,g);mesh(BX(10,5,1),0xb3e5fc,0,2.9,-5.8,g);top=18}
+  if(type==="temple"){mesh(BX(22,1.2,16),0xfff3e0,0,1,-14,g);mesh(BX(18,7,12),0xfff8e1,0,5,-14,g);[0,1,2].forEach(i=>{const r=mesh(CO(13-i*3,3.4,4),i%2?0xc62828:0xf9a825,0,10+i*2.6,-14,g);r.rotation.y=Math.PI/4;r.scale.z=0.75});mesh(CO(0.6,5,8),0xffd23f,0,18,-14,g);top=23}
+  if(type==="park"){const pond=mesh(CY(10,10,0.3,24),0x4fc3f7,0,0.55,-12,g);pond.receiveShadow=true;tree(-14+cx,cz-22,1.1);tree(14+cx,cz-22,1);tree(cx-16,cz-4,0.9);tree(cx+16,cz-4,1.2);
+    if(name.includes("ซาฟารี")){mesh(CAP(0.8,5),0xffc107,6,5,-12,g);mesh(SP(1.1,10),0xffc107,6,8.6,-11,g);[[5.4,-12.6],[6.6,-12.6],[5.4,-11.4],[6.6,-11.4]].forEach(([a,b])=>mesh(CY(0.25,0.25,3,6),0xffc107,a,1.8,b,g))}
+    top=14}
+  if(type==="market"){for(let i=0;i<4;i++){const x=-12+i*8;mesh(CY(0.1,0.1,4,6),0x795548,x,2.4,-12,g);const u=mesh(CO(3.6,1.8,10),[0xff5252,0xffd23f,0x4caf50,0x29b6f6][i],x,4.8,-12,g)}mesh(BX(30,0.3,8),0x4fc3f7,0,0.45,-22,g);mesh(BX(4,0.6,1.6),0x8d6e63,-4,0.8,-22,g);mesh(BX(4,0.6,1.6),0x8d6e63,6,0.8,-23,g);top=12}
+  if(type==="cafe"){building(18,8,14,c,0,-15,g);const aw=mesh(BX(19,0.4,4),0xffffff,0,6,-6.3,g);aw.rotation.x=0.3;mesh(BX(4,4.5,0.6),0x6d4c41,0,2.6,-7.9,g);[-7,7].forEach(x=>{mesh(CY(1,0.8,1.4,10),0xa1887f,x,1.1,-6,g);mesh(SP(1.4,10),0x43a047,x,2.7,-6,g)});top=14}
+  const s=lab(name,"#"+c.toString(16).padStart(6,"0"),"#fff");s.position.set(0,top+5,-12);g.add(s);
+}
+function build(){
+  ren=new THREE.WebGLRenderer({canvas:$("cv"),antialias:true});ren.setPixelRatio(Math.min(devicePixelRatio,1.5));ren.shadowMap.enabled=true;ren.shadowMap.type=THREE.PCFSoftShadowMap;ren.outputEncoding=THREE.sRGBEncoding;ren.toneMapping=THREE.ACESFilmicToneMapping;ren.toneMappingExposure=1.05;
+  if("outputEncoding" in ren)ren.outputEncoding=THREE.sRGBEncoding;
+  scene=new THREE.Scene();scene.background=skyTex();scene.fog=new THREE.Fog(0xd8ecff,110,300);WT=winTex();
+  cam=new THREE.PerspectiveCamera(60,1,0.5,600);
+  scene.add(new THREE.HemisphereLight(0xdff1ff,0x6f8f5a,0.9));
+  sun=new THREE.DirectionalLight(0xfff0d6,2.0);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);const sc=sun.shadow.camera;sc.left=-45;sc.right=45;sc.top=45;sc.bottom=-45;sc.near=1;sc.far=200;sun.shadow.bias=-0.0006;scene.add(sun);scene.add(sun.target);
+  const ground=new THREE.Mesh(BX(700,1,700),texMat('#6fae54',40,60,60));ground.position.y=-0.5;ground.receiveShadow=true;scene.add(ground);const asph=texMat('#4a4f57',30,1,40,false,0.9),asph2=texMat('#4a4f57',30,40,1,false,0.9);
+  // roads, sidewalks, crosswalks
+  R.forEach(v=>{const a=new THREE.Mesh(BX(RW,0.1,LIM*2+RW),asph),b2=new THREE.Mesh(BX(LIM*2+RW,0.1,RW),asph2);a.position.set(v,0.05,0);b2.position.set(0,0.06,v);a.receiveShadow=b2.receiveShadow=true;scene.add(a,b2);
+    for(let t=-LIM;t<LIM;t+=10){const d1=mesh(BX(0.35,0.12,4.5),0xffffff,v,0.12,t+5,scene),d2=mesh(BX(4.5,0.13,0.35),0xffffff,t+5,0.13,v,scene);d1.castShadow=d2.castShadow=false}});
+  R.forEach(x=>R.forEach(z=>{for(let k=-2;k<=2;k++){const s1=mesh(BX(1.2,0.14,3),0xffffff,x+k*2.2,0.14,z-HALF-2,scene),s2=mesh(BX(3,0.14,1.2),0xffffff,x-HALF-2,0.14,z+k*2.2,scene);s1.castShadow=s2.castShadow=false}}));
+  const bc=[0x5aa9e6,0xf28482,0xf6bd60,0x84a59d,0xb8b8ff,0xf7a072,0x90be6d,0xe5989b,0x7fc8f8,0xffb4a2];let k=0;
+  const blocks=[];for(let i=0;i<5;i++)for(let j=0;j<5;j++)blocks.push([i,j]);const SWM=texMat('#cfc8b8',25,12,12,true),GRM=texMat('#76b85b',45,10,10);
+  blocks.forEach(([i,j])=>{const cx=(R[i]+R[i+1])/2,cz=(R[j]+R[j+1])/2,sz=80-RW;const sw=new THREE.Mesh(BX(sz,0.5,sz),SWM);sw.position.set(cx,0.25,cz);sw.receiveShadow=true;scene.add(sw);const gr=new THREE.Mesh(BX(sz-8,0.55,sz-8),GRM);gr.position.set(cx,0.3,cz);gr.receiveShadow=true;scene.add(gr);
+    [[-31,-31],[31,-31],[-31,31],[31,31]].forEach(([a,b])=>lamp(cx+a,cz+b))});
+  // college (center block)
+  {building(40,14,20,0xfafafa,0,12,null);mesh(BX(42,1.4,22),0x1565c0,0,15.2,12,scene);mesh(BX(10,6,1),0x90caf9,0,3.4,1.6,scene);const fl=mesh(CY(0.15,0.15,12,6),0x9e9e9e,-14,6.4,-2,scene);mesh(BX(3,2,0.1),0xff3b47,-12.5,11.5,-2,scene);
+   const s=lab("วิทยาลัย BCBAT","#1565c0","#fff",560,128,58);s.position.set(0,22,10);scene.add(s);tree(-16,-14);tree(16,-14);}
+  const free=shuffle(blocks.filter(([i,j])=>!(i===2&&j===2)));
+  PL.forEach((p,n)=>{const [i,j]=free[n];const cx=(R[i]+R[i+1])/2,cz=(R[j]+R[j+1])/2;
+    landmark(p[1],p[2],cx,cz+2,p[0]);places.push({name:p[0],col:p[2],x:cx,z:R[j]+HALF-2.5});
+    if(p[1]!=="park")[[-22,20],[22,20]].forEach(([a,b],m)=>{const hh=8+((n+m)%4)*5;building(14,hh,12,bc[(k++)%bc.length],cx+a,cz+b)});
+    if(p[1]!=="park")tree(cx,cz+22,0.9)});
+  free.slice(PL.length).forEach(([i,j],n)=>{const cx=(R[i]+R[i+1])/2,cz=(R[j]+R[j+1])/2;[[-15,-15],[15,-15],[-15,15],[15,15]].forEach(([a,b],m)=>{const hh=10+((n*3+m)%5)*6;building(16,hh,16,bc[(k++)%bc.length],cx+a,cz+b)})});
+  // coins & boost pads
+  const cg=new THREE.CylinderGeometry(1.1,1.1,0.3,18),cm=new THREE.MeshStandardMaterial({color:0xffc928,emissive:0x6a4000,metalness:0.7,roughness:0.3});
+  for(let n=0;n<80;n++){const onX=Math.random()<0.5,r=R[Math.floor(Math.random()*6)],t=(Math.random()*2-1)*(LIM-6);const x=onX?t:r+(Math.random()*6-3),z=onX?r+(Math.random()*6-3):t;const c=new THREE.Mesh(cg,cm);c.rotation.x=Math.PI/2;c.position.set(x,1.6,z);c.castShadow=true;scene.add(c);coins.push(c)}
+  const pm=new THREE.MeshBasicMaterial({color:0x29b6f6});
+  for(let n=0;n<16;n++){const onX=n%2===0,r=R[1+Math.floor(Math.random()*4)],t=R[Math.floor(Math.random()*5)]+40;const p=new THREE.Mesh(new THREE.BoxGeometry(onX?8:9,0.2,onX?9:8),pm);p.position.set(onX?t:r,0.25,onX?r:t);scene.add(p);
+    [-1.6,1.6].forEach(o=>{const a=new THREE.Mesh(new THREE.ConeGeometry(1.6,2.4,3),new THREE.MeshBasicMaterial({color:0xffffff}));a.rotation.x=-Math.PI/2;a.rotation.z=onX?-Math.PI/2:0;a.scale.y=0.1;a.position.set(onX?o:0,0.2,onX?0:o);p.add(a)});pads.push(p)}
+  ring=new THREE.Mesh(new THREE.TorusGeometry(3.6,0.55,10,40),new THREE.MeshBasicMaterial({color:0x37e05a}));ring.rotation.x=Math.PI/2;ring.position.y=0.6;scene.add(ring);
+  const pil=new THREE.Mesh(new THREE.CylinderGeometry(3.2,3.2,40,24,1,true),new THREE.MeshBasicMaterial({color:0x37e05a,transparent:true,opacity:0.22,side:THREE.DoubleSide,depthWrite:false}));pil.rotation.x=-Math.PI/2;pil.position.z=-20;ring.add(pil);
+  R.forEach(x=>R.forEach(z=>{trafficLight(x+HALF+1.2,z-HALF-1.2,true);trafficLight(x-HALF-1.2,z+HALF+1.2,false)}));
+  for(let n=0;n<14;n++)npcCar();
+  addStations();
+  bike=makeRider();scene.add(bike);
+  arrow=new THREE.Group();const ah=new THREE.Mesh(new THREE.ConeGeometry(0.9,2,3),new THREE.MeshBasicMaterial({color:0xffd23f}));ah.rotation.x=Math.PI/2;ah.position.z=1;arrow.add(ah);const at=new THREE.Mesh(new THREE.BoxGeometry(0.6,0.3,1.6),new THREE.MeshBasicMaterial({color:0xffd23f}));at.position.z=-0.5;arrow.add(at);arrow.position.y=9;scene.add(arrow);
+  resize();addEventListener("resize",resize);
+}
+function resize(){if(!ren)return;const w=innerWidth,h=innerHeight;ren.setSize(w,h,false);cam.aspect=w/h;cam.fov=w<h?75:60;cam.updateProjectionMatrix()}
+// ---------- fuel stations & route
+const STA=[];let fuel=100,routeKey="",routeMesh=null,route=[];
+function addStations(){[[1,0],[4,1],[1,3],[4,4],[2,2]].forEach(([i,j])=>{const x=R[i],z=(R[j]+R[j+1])/2;const g=new THREE.Group();g.position.set(x+HALF+3.5,0,z);scene.add(g);
+    [[-2.2,-4],[2.2,-4],[-2.2,4],[2.2,4]].forEach(([a,b])=>mesh(CY(0.25,0.25,6,8),0xeeeeee,a,3,b,g));mesh(BX(7,0.7,11),0xff6f00,0,6.3,0,g);mesh(BX(7.2,0.3,11.2),0xffffff,0,5.9,0,g);
+    [-3,3].forEach(b=>{mesh(BX(1,2.2,0.8),0x1565c0,0,1.4,b,g);mesh(BX(0.7,0.5,0.1),0xb3e5fc,0,2,b+0.45,g)});
+    const s=lab("ปั๊มน้ำมัน","#ff6f00","#fff",360,120,56);s.position.set(0,10,0);g.add(s);
+    const pad=new THREE.Mesh(BX(10,0.2,12),new THREE.MeshStandardMaterial({color:0xff9800,transparent:true,opacity:0.55}));pad.position.set(x,0.18,z);scene.add(pad);STA.push({x,z})})}
+const nr=v=>R.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a);
+function plan(tx,tz){const rx=nr(car.x),rz=nr(car.z),onV=Math.abs(car.x-rx)<Math.abs(car.z-rz);const pts=[];
+  const tOnH=Math.abs(tz-nr(tz))<Math.abs(tx-nr(tx));
+  if(tOnH){const zT=nr(tz);if(!onV&&rz===zT){pts.push([tx,zT])}else if(onV){pts.push([rx,zT],[tx,tz])}else{let best=R[0],bd=1e9;R.forEach(r=>{const d=Math.abs(car.x-r)+Math.abs(tx-r);if(d<bd-0.01||(Math.abs(d-bd)<0.01&&Math.abs(car.x-r)<Math.abs(car.x-best))){bd=d;best=r}});pts.push([best,rz],[best,zT],[tx,tz])}}
+  else{const xT=nr(tx);if(onV&&rx===xT){pts.push([xT,tz])}else if(!onV){pts.push([xT,rz],[tx,tz])}else{let best=R[0],bd=1e9;R.forEach(r=>{const d=Math.abs(car.z-r)+Math.abs(tz-r);if(d<bd-0.01||(Math.abs(d-bd)<0.01&&Math.abs(car.z-r)<Math.abs(car.z-best))){bd=d;best=r}});pts.push([rx,best],[xT,best],[tx,tz])}}
+  while(pts.length>1&&Math.hypot(pts[0][0]-car.x,pts[0][1]-car.z)<5)pts.shift();return pts}
+function drawRoute(pts){const key=pts.map(p=>p.map(Math.round).join(",")).join("|");if(key===routeKey)return;routeKey=key;if(routeMesh)scene.remove(routeMesh);routeMesh=new THREE.Group();scene.add(routeMesh);
+  const m=new THREE.MeshBasicMaterial({color:0xffd23f,transparent:true,opacity:0.75,depthWrite:false});let px=nr(car.x)===car.x?car.x:car.x,pz=car.z;
+  [[car.x,car.z],...pts].forEach((p,i,a)=>{if(!i)return;const [x0,z0]=a[i-1],[x1,z1]=p;const L=Math.hypot(x1-x0,z1-z0);if(L<0.5)return;
+    for(let s=3;s<L;s+=5){const c=new THREE.Mesh(CO(0.9,1.6,3),m);c.position.set(x0+(x1-x0)*s/L,0.35,z0+(z1-z0)*s/L);c.rotation.x=Math.PI/2;c.rotation.z=-Math.atan2(x1-x0,z1-z0);c.scale.y=0.15;routeMesh.add(c)}})}
+// ---------- minimap
+const mc=$("mini").getContext("2d");
+function mini(){const W=340,s=W/(LIM*2+20),o=W/2;mc.fillStyle="#9ede84";mc.fillRect(0,0,W,W);mc.strokeStyle="#5b6470";mc.lineWidth=RW*s*1.4;mc.lineCap="round";R.forEach(v=>{mc.beginPath();mc.moveTo(o+v*s,o-LIM*s);mc.lineTo(o+v*s,o+LIM*s);mc.stroke();mc.beginPath();mc.moveTo(o-LIM*s,o+v*s);mc.lineTo(o+LIM*s,o+v*s);mc.stroke()});
+  mc.fillStyle="#1565c0";mc.fillRect(o-12,o+2,24,16);
+  STA.forEach(p=>{mc.fillStyle=fuel<30?"#ff1744":"#ff6f00";mc.fillRect(o+p.x*s-7,o+p.z*s-7,14,14);mc.fillStyle="#fff";mc.font="700 11px Mali";mc.textAlign="center";mc.fillText("⛽".length?"P":"",o+p.x*s,o+p.z*s+4)});
+  if(st.job&&route.length){mc.strokeStyle="#ffd23f";mc.lineWidth=7;mc.lineJoin="round";mc.beginPath();mc.moveTo(o+car.x*s,o+car.z*s);route.forEach(p=>mc.lineTo(o+p[0]*s,o+p[1]*s));mc.stroke();
+    const p=st.job.p,pulse=11+Math.sin(tt*6)*3;mc.fillStyle="#37e05a";mc.beginPath();mc.arc(o+p.x*s,o+p.z*s,pulse,0,7);mc.fill();mc.strokeStyle="#fff";mc.lineWidth=4;mc.stroke()}
+  mc.save();mc.translate(o+car.x*s,o+car.z*s);mc.rotate(-car.h+Math.PI);mc.fillStyle="#ff3b47";mc.beginPath();mc.moveTo(0,-15);mc.lineTo(11,12);mc.lineTo(-11,12);mc.closePath();mc.fill();mc.strokeStyle="#fff";mc.lineWidth=3;mc.stroke();mc.restore()}
+// ---------- loop
+let last=0,tt=0,mt=0;
+function frame(t){
+  const dt=Math.min(0.05,(t-last)/1000||0);last=t;tt+=dt;
+  if(!st.asking&&st.job&&!st.crash){
+    let ix=joy.x,iy=joy.y;if(keys.ArrowUp||keys.KeyW)iy=1;if(keys.ArrowDown||keys.KeyS)iy=-1;if(keys.ArrowLeft||keys.KeyA)ix=-1;if(keys.ArrowRight||keys.KeyD)ix=1;
+    const max=fuel<=0?6:(car.boost>0?42:28);car.boost=Math.max(0,car.boost-dt);
+    car.v+=iy*(iy>0?22:30)*dt;if(car.boost>0)car.v+=30*dt;if(brake||keys.Space)car.v*=Math.pow(0.02,dt);car.v*=Math.pow(0.6,dt);if(!iy&&!car.boost)car.v*=Math.pow(0.3,dt);
+    car.v=Math.max(-8,Math.min(max,car.v));car.h-=ix*2.4*dt*Math.max(-1,Math.min(1,car.v/6));
+    const nx=car.x+Math.sin(car.h)*car.v*dt,nz=car.z+Math.cos(car.h)*car.v*dt;fuel=Math.max(0,fuel-Math.abs(car.v)*dt*0.017);
+    const ok=(x,z)=>Math.abs(x)<=LIM&&Math.abs(z)<=LIM&&!inBlock(x,z);const headOn=!ok(nx,nz)&&Math.abs(car.v)>11&&(ok(car.x,nz)?Math.abs(Math.sin(car.h))>0.75:ok(nx,car.z)?Math.abs(Math.cos(car.h))>0.75:true);if(headOn){crash("ชนตึก!")}else if(npcs.some(n=>Math.hypot(n.g.position.x-nx,n.g.position.z-nz)<3.3)&&Math.abs(car.v)>4){crash("ชนรถ!")}else if(ok(nx,nz)){car.x=nx;car.z=nz}else if(ok(nx,car.z)){car.x=nx;car.v*=0.92}else if(ok(car.x,nz)){car.z=nz;car.v*=0.92}else car.v*=0.5
+    coins.forEach(c=>{if(c.visible&&Math.abs(c.position.x-car.x)<2.4&&Math.abs(c.position.z-car.z)<2.4){c.visible=false;st.coins++;st.money+=5;$("money").textContent="$"+st.money;toast("+$5",400)}});
+    const ns=STA.find(p=>Math.abs(p.x-car.x)<6&&Math.abs(p.z-car.z)<7);if(ns&&fuel<99){const was=fuel;fuel=Math.min(100,fuel+70*dt);car.v*=Math.pow(0.05,dt);toast("กำลังเติมน้ำมัน…",500);if(fuel>=100&&was<100){st.money=Math.max(0,st.money-2);$("money").textContent="$"+st.money;toast("เติมเต็มถังแล้ว! −$2",1300)}}
+    if(fuel<=0)toast("น้ำมันหมด! ค่อย ๆ ไปปั๊มที่ใกล้ที่สุด",900);
+    pads.forEach(p=>{if(Math.abs(p.position.x-car.x)<4.5&&Math.abs(p.position.z-car.z)<4.5&&car.boost<0.5&&car.v>2){car.boost=1.6;toast("บูสต์!",600)}});
+  }
+  coins.forEach(c=>c.rotation.z=tt*3);updWorld(dt,tt);
+  bike.position.set(car.x,0,car.z);if(sun){sun.position.set(car.x+30,80,car.z+25);sun.target.position.set(car.x,0,car.z)}if(bike.userData.head)bike.userData.head.position.y=4.85+Math.sin(tt*10)*Math.min(1,Math.abs(car.v)/20)*0.08;bike.rotation.y=car.h;bike.rotation.z=-(joy.x||(keys.ArrowLeft||keys.KeyA?-1:keys.ArrowRight||keys.KeyD?1:0))*Math.min(1,Math.abs(car.v)/10)*0.25;
+  const j=st.job;
+  if(j&&!st.asking){ring.visible=true;ring.position.set(j.p.x,0.6,j.p.z);ring.scale.setScalar(1+Math.sin(tt*4)*0.08);
+    route=plan(j.p.x,j.p.z);drawRoute(route);const w=route[0];
+    arrow.visible=true;arrow.position.set(car.x,8+Math.sin(tt*5)*0.3,car.z);arrow.rotation.y=Math.atan2(w[0]-car.x,w[1]-car.z);
+    const d=Math.hypot(j.p.x-car.x,j.p.z-car.z);let tot=0,px=car.x,pz=car.z;route.forEach(p=>{tot+=Math.abs(p[0]-px)+Math.abs(p[1]-pz);px=p[0];pz=p[1]});
+    let ins="ตรงไปเลย";{let hd=Math.atan2(w[0]-car.x,w[1]-car.z)-car.h;while(hd>Math.PI)hd-=2*Math.PI;while(hd<-Math.PI)hd+=2*Math.PI;if(Math.abs(hd)>2.2)ins="กลับรถ";}if(route.length>1){const a1=Math.atan2(w[0]-car.x,w[1]-car.z),a2=Math.atan2(route[1][0]-w[0],route[1][1]-w[1]);let df=a2-a1;while(df>Math.PI)df-=2*Math.PI;while(df<-Math.PI)df+=2*Math.PI;const dw=Math.round(Math.hypot(w[0]-car.x,w[1]-car.z));if(Math.abs(df)>0.5&&ins!=="กลับรถ")ins=`อีก ${dw} ม. ${df>0?"เลี้ยวซ้าย":"เลี้ยวขวา"}`}
+    let fs="";if(fuel<30){const n=STA.reduce((a,p)=>Math.hypot(p.x-car.x,p.z-car.z)<Math.hypot(a.x-car.x,a.z-car.z)?p:a);fs=` · ปั๊มใกล้สุด ${Math.round(Math.hypot(n.x-car.x,n.z-car.z))} ม.`}
+    $("dist").textContent=`${ins} · ถึง ${j.p.name} อีก ${Math.round(tot)} ม.${fs}`;
+    if(d<4.6){car.v=0;arrive()}}else{ring.visible=false;arrow.visible=false;if(routeMesh){scene.remove(routeMesh);routeMesh=null;routeKey=""}}
+  if((mt+=0)>=0){const fb=$("fuelbox");$("fuel").style.width=fuel+"%";$("fuel").style.background=fuel<30?"#ffd23f":"#7dff8f";fb.classList.toggle("low",fuel<30)}
+  const bx=car.x-Math.sin(car.h)*13,bz=car.z-Math.cos(car.h)*13;const k=Math.min(1,dt*4);cam.position.x+=(bx-cam.position.x)*k;cam.position.z+=(bz-cam.position.z)*k;cam.position.y=8.5;
+  cam.lookAt(car.x+Math.sin(car.h)*4,2.5,car.z+Math.cos(car.h)*4);ren.render(scene,cam);
+  if((mt+=dt)>0.1){mt=0;mini()}
+  if(st.started)requestAnimationFrame(frame);
+}
+function crash(what){if(st.crash)return;st.crash=true;car.v=0;joy={x:0,y:0};const o=$("er"),c=$("ercount");$("erwhat").textContent=what;o.classList.remove("hide");let s=5;c.textContent=s;
+  const iv=setInterval(()=>{s--;c.textContent=Math.max(s,0);if(s<=0){clearInterval(iv);const nr=v=>R.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a);const rx=nr(car.x),rz=nr(car.z);
+    if(Math.abs(car.x-rx)<Math.abs(car.z-rz))car.x=rx;else car.z=rz;car.v=0;o.classList.add("hide");st.crash=false;toast("ออกจากโรงพยาบาลแล้ว ขับระวังนะ!",1500)}},1000)}
+let tid;function toast(t,ms=1200){const e=$("toast");if(e.textContent===t&&e.classList.contains("on"))return;e.textContent=t;e.classList.add("on");clearTimeout(tid);tid=setTimeout(()=>e.classList.remove("on"),ms)}
+// ---------- orders
+function offer(){
+  st.job=null;const seo=st.done<NSEO;const used=new Set(st.usedP||[]);
+  const opts=shuffle(places.filter(p=>!used.has(p.name)&&Math.hypot(p.x-car.x,p.z-car.z)>60)).slice(0,3);
+  if(opts.length<2)opts.push(...shuffle(places).slice(0,3-opts.length));
+  $("ohint").textContent=(seo?`ย่าน SEO · ออเดอร์ ${st.done+1}/${N}`:`เมืองเก่า ทบทวนบท 1–3 · ออเดอร์ ${st.done+1}/${N}`)+" · ยิ่งไกลค่าส่งยิ่งสูง";
+  const d=new Date();$("clock").textContent=d.getHours()+":"+String(d.getMinutes()).padStart(2,"0");
+  const oc=$("oc");oc.innerHTML="";
+  opts.forEach(p=>{const dist=Math.round(Math.hypot(p.x-car.x,p.z-car.z)),pay=60+Math.round(dist/5),f=FOOD[Math.floor(Math.random()*FOOD.length)];
+    const b=document.createElement("button");const ic=document.createElement("span");ic.className="fd";ic.style.background=f[1];ic.textContent=f[0];
+    const mid=document.createElement("span");const t1=document.createElement("b");t1.textContent=p.name;const t2=document.createElement("small");t2.textContent=`ส่ง${f[0]} · ${dist} เมตร`;mid.append(t1,t2);
+    const pr=document.createElement("span");pr.className="pay";pr.textContent="$"+pay;const ps=document.createElement("small");ps.textContent="ค่าส่ง";pr.appendChild(ps);
+    b.append(ic,mid,pr);b.onclick=()=>take(p,pay,f[0]);oc.appendChild(b)});
+  $("om").classList.remove("hide");
+}
+function take(p,pay,food){$("om").classList.add("hide");st.usedP=[...(st.usedP||[]),p.name];
+  const seo=st.done<NSEO;const q=(seo?st.seoQ:st.oldQ).shift();st.job={p,pay,food,q,seo,t:performance.now()};
+  $("ord").textContent=`ออเดอร์ ${st.done+1}/${N} · ส่ง${food}`;$("zone").textContent=(seo?"ย่าน SEO":"เมืองเก่า บทที่ 1–3")+" · ขี่ตามลูกศรเหลือง";st.asking=false;toast("ไปเลย!",800)}
+function arrive(){
+  st.asking=true;joy={x:0,y:0};const j=st.job,q=j.q;$("door").textContent=`ถึง ${j.p.name} แล้ว! ลูกค้าถามก่อนรับ${j.food}…`;$("qt").textContent=q[0];
+  const ops=$("ops");ops.innerHTML="";$("fb").classList.add("hide");$("nx").classList.add("hide");
+  shuffle([1,2,3,4]).forEach(k=>{const b=document.createElement("button");b.textContent=q[k];b.onclick=()=>answer(k===1,b);ops.appendChild(b)});
+  $("qm").classList.remove("hide");st.t0=performance.now();tipTick();
+}
+let ti;const tip=()=>Math.max(0,50-Math.floor((performance.now()-st.t0)/1000)*3);
+function tipTick(){clearInterval(ti);$("tipline").textContent="ทิปตอนนี้ $50";ti=setInterval(()=>{$("tipline").textContent="ทิปตอนนี้ $"+tip()},250)}
+function answer(ok,btn){
+  clearInterval(ti);const j=st.job,q=j.q;[...$("ops").children].forEach(b=>{b.disabled=true;if(b.textContent===q[1])b.classList.add("ok")});
+  let got;if(ok){got=j.pay+tip();st.right++}else{got=10;btn.classList.add("no")}(st.log=st.log||[]).push({q:q[0],a:q[1],ok});
+  st.money+=got;st.done++;$("tipline").textContent="";
+  const fb=$("fb");fb.className="fb "+(ok?"ok":"no");fb.innerHTML="";
+  const h=document.createElement("b");h.textContent=ok?`ส่งสำเร็จ! ลูกค้าให้ 5 ดาว +$${got}`:`ตอบผิด ลูกค้าไม่พอใจ… ได้แค่ +$${got}`;
+  const p=document.createElement("div");p.textContent=q[5];fb.append(h,p);
+  $("nx").textContent=st.done>=N?"ดูยอดเงินรวม":"รับออเดอร์ต่อไป";$("nx").classList.remove("hide");$("money").textContent="$"+st.money;
+}
+function next(){$("qm").classList.add("hide");st.job=null;if(st.done>=N)return finish();if(st.done===NSEO)toast("ปลดล็อกเมืองเก่า! ทบทวนบท 1–3",1600);setTimeout(offer,st.done===NSEO?1400:300)}
+function finish(){st.started=false;$("game").classList.add("hide");$("end").classList.remove("hide");$("endname").textContent=st.name;$("endmoney").textContent="$"+st.money;$("endstat").textContent=`ตอบถูก ${st.right} จาก ${N} ข้อ · เก็บเหรียญ ${st.coins} เหรียญ`;
+  const fill=(id,arr)=>{const dl=$(id);dl.innerHTML="";const seen=new Set();arr.forEach(q=>{const k=q[1].replace(/ \(.*\)/,"");if(seen.has(k))return;seen.add(k);const d=document.createElement("div"),a=document.createElement("dt"),b=document.createElement("dd");const NM={"ทำให้เว็บเป็น https":"https (แม่กุญแจ)","รู้ว่าลูกค้าเราคือใคร":"SEO 7 ขั้น · ขั้นแรก = รู้ว่าลูกค้าเราคือใคร"};a.textContent=NM[q[1]]||q[1];b.textContent=q[5];d.append(a,b);dl.appendChild(d)})};
+  fill("sumA",SEO);fill("sumB",OLD);const ol=$("mylog");ol.innerHTML="";(st.log||[]).forEach(l=>{const li=document.createElement("li"),s=document.createElement("span");s.className=l.ok?"ok":"no";s.textContent=l.ok?"ถูก ":"ผิด ";li.append(s,document.createTextNode(l.q+" → "+l.a));ol.appendChild(li)})}
+// ---------- controls
+const J=$("joy"),K=$("knob");let jid=null;
+function jm(e){const r=J.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,rad=r.width/2;let dx=e.clientX-cx,dy=e.clientY-cy;const d=Math.hypot(dx,dy);if(d>rad){dx*=rad/d;dy*=rad/d}K.style.transform=`translate(${dx}px,${dy}px)`;joy={x:dx/rad,y:-dy/rad}}
+J.addEventListener("pointerdown",e=>{jid=e.pointerId;J.setPointerCapture(jid);jm(e)});
+J.addEventListener("pointermove",e=>{if(e.pointerId===jid)jm(e)});
+const jup=e=>{if(e.pointerId!==jid)return;jid=null;K.style.transform="";joy={x:0,y:0}};J.addEventListener("pointerup",jup);J.addEventListener("pointercancel",jup);
+const B=$("brake");B.addEventListener("pointerdown",()=>brake=true);["pointerup","pointerleave","pointercancel"].forEach(ev=>B.addEventListener(ev,()=>brake=false));
+addEventListener("keydown",e=>{if(st.started&&/^(Arrow|Key[WASD]|Space)/.test(e.code)){keys[e.code]=true;e.preventDefault()}});addEventListener("keyup",e=>{keys[e.code]=false});
+$("f").addEventListener("submit",async e=>{e.preventDefault();const n=$("nm").value.trim();if(!n)return;st.name=n;$("who").textContent=n;
+  $("start").classList.add("hide");$("game").classList.remove("hide");
+  if(!three()){$("dist").textContent="โหลดฉาก 3 มิติไม่สำเร็จ ลองรีเฟรช";return}
+  if(!ren){try{await document.fonts.load('700 56px Mali')}catch(e){}build()}cam.position.set(car.x-13,8.5,car.z);st.started=true;requestAnimationFrame(t=>{last=t;frame(t)});
+  $("ord").textContent="รอออเดอร์…";$("zone").textContent="";setTimeout(offer,900)});
+$("nx").addEventListener("click",next);
+// board (teacher types scores in; saved on this device)
+let seen=[];try{seen=JSON.parse(localStorage.getItem("riderBoard")||"[]")}catch(e){seen=[]}
+const save=()=>{try{localStorage.setItem("riderBoard",JSON.stringify(seen))}catch(e){}};
+function renderBoard(){
+  const list=seen.slice().sort((a,b)=>b.m-a.m);const rows=$("rows");rows.innerHTML="";
+  if(!list.length){const e=document.createElement("div");e.className="empty";e.textContent="ยังไม่มีคะแนน";rows.appendChild(e);return}
+  const top=list[0].m||1;
+  list.forEach((p,k)=>{const r=document.createElement("div");r.className="r";
+    const n=document.createElement("div");n.className="n";n.textContent=k+1;
+    const mid=document.createElement("div");const nm=document.createElement("div");nm.textContent=p.n;
+    const bar=document.createElement("div");bar.className="bar";const i=document.createElement("i");i.style.width=(p.m/top*100)+"%";bar.appendChild(i);mid.append(nm,bar);
+    const m=document.createElement("div");m.className="m";m.textContent="$"+p.m;
+    const x=document.createElement("button");x.className="x";x.textContent="ลบ";x.onclick=()=>{seen=seen.filter(s=>s!==p);save();renderBoard()};
+    r.append(n,mid,m,x);rows.appendChild(r)});
+}
+$("bf").addEventListener("submit",e=>{e.preventDefault();const n=$("bn").value.trim(),m=Math.max(0,Math.floor(+$("bm").value||0));if(!n)return;
+  const old=seen.find(s=>s.n===n);if(old)old.m=m;else seen.push({n,m});save();renderBoard();$("bn").value="";$("bm").value="";$("bn").focus()});
+function route2(){const b=location.hash==="#board";$("board").classList.toggle("hide",!b);if(b){$("start").classList.add("hide");$("game").classList.add("hide");$("end").classList.add("hide");renderBoard()}else if(!st.name){$("start").classList.remove("hide")}}
+addEventListener("hashchange",route2);route2();
+skinVis();if(three())pvInit();else addEventListener("load",()=>{if(three())pvInit()});
+}
+</script>
+</body>
+</html>
